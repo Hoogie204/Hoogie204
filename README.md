@@ -16,6 +16,30 @@ I'm exploring how human creativity, hands-on experience and AI-assisted engineer
 - Human-led, AI-assisted development workflows
 - Home automation and creative technology experiments
 
+## My technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Infrastructure | Proxmox, Ceph, Virtualization, Self-hosting |
+| Networking | UniFi, OPNsense, WireGuard, VLANs |
+| Operating Systems | Windows Server, Linux, Debian |
+| Data & Databases | Microsoft SQL Server |
+| Identity & Security | Authentik, Microsoft Entra ID, SSO |
+| Application Infrastructure | Docker, Nginx, Reverse Proxies, APIs |
+| Automation | PowerShell, Python, Bash, Node-RED |
+| Smart Environments | Home Assistant, IoT |
+| Development | Git, Human-led AI-assisted Engineering |
+
+## Beyond the code
+
+I believe great software starts with understanding
+the problem, not necessarily knowing how to write
+every line of code.
+
+My approach combines practical systems experience,
+curiosity, creative problem-solving, AI-assisted
+engineering and hands-on validation.
+
 ## My approach
 
 **Human-inspired. AI-engineered. Human-challenged. Quality-proven.**
