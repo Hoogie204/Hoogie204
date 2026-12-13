@@ -40,6 +40,14 @@ My approach combines practical systems experience,
 curiosity, creative problem-solving, AI-assisted
 engineering and hands-on validation.
 
+## My development studio
+
+I founded [**Hoogie Labs**](https://github.com/HoogieLabs) as an independent development studio where ambitious ideas, practical systems experience and human-led, AI-assisted engineering come together.
+
+It's where experiments evolve into products, curiosity becomes innovation and quality is proven through real-world validation.
+
+**From imagination to engineering.**
+
 ## My approach
 
 **Human-inspired. AI-engineered. Human-challenged. Quality-proven.**
